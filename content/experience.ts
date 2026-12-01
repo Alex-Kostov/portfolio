@@ -9,13 +9,14 @@ export const experience: Role[] = [
     location: "Sofia, Bulgaria",
     arrangement: "Hybrid",
     bullets: [
-      "Built complex UIs with React, Next.js, TypeScript, TailwindCSS, shadcn/ui, and Redux for custom HFT (high-frequency trading) platforms, ensuring scalability and maintainability.",
-      "Developed a client-facing B2B platform enabling institutional clients to execute orders directly through the system.",
-      "API Integration: Built Node.js/Express API gateways connecting front-end applications with backend services.",
-      "UX & Component Design: Designed reusable UI components, data-heavy dashboards, and complex AG Grid Enterprise tables and charts to support live market data workflows.",
-      "Code Quality & Practices: Applied strongly typed TypeScript, latest React/Next.js patterns, and internal UI toolkit packages for consistency across projects.",
-      "Maintained internal shared component libraries with Storybook, ensuring design and behavior consistency across products.",
-      "Cross-team Collaboration: Worked closely with quantitative engineers and backend developers to translate requirements into reliable user-facing solutions in an Agile workflow.",
+      "Sole developer of the user interfaces for 90K Capital's trading and internal platforms, with full-stack work across frontend, backend, and database.",
+      "Internal trading platform: React and Node.js application with advanced real-time dashboards and custom AG Grid Enterprise data tables; supporting colleagues on the Java backend using LLM-assisted development.",
+      "User-facing trading execution portal (Next.js) enabling institutional clients to execute orders directly.",
+      "Back-office platform (Next.js, Python backend).",
+      "Private component library (Storybook) shared across all projects.",
+      "Company public website.",
+      "Cross-team collaboration with quantitative engineers and backend developers in an Agile workflow.",
+      "Using Claude, Codex, and other LLMs throughout the workflow, from coding and debugging to refactoring.",
     ],
   },
   {
@@ -54,9 +55,8 @@ export const experience: Role[] = [
     location: "Sofia, Bulgaria",
     arrangement: "Full-time",
     bullets: [
-      "PHP web development for WordPress: theme and plugin modifications, plugin development, and WordPress Core contribution.",
-      "Built deployment pipelines via Buddy; daily workflow with Linux, Git, Asana, and Slack.",
-      "Worked across Gutenberg, WooCommerce, WP Bakery, Classic Editor, and WP Engine using JavaScript, jQuery, and MySQL.",
+      "PHP and WordPress development: themes, plugins, and WordPress Core contribution.",
+      "Built deployment pipelines (Buddy); worked with Linux, Git, WooCommerce, Gutenberg, and MySQL.",
     ],
   },
 ];

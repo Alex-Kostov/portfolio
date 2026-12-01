@@ -12,13 +12,13 @@ const cormorant = Cormorant({
 });
 
 export const metadata: Metadata = {
-  title: "Aleksandar Kostov — Full-Stack Developer",
+  title: "Aleksandar Kostov — Full-Stack Engineer",
   description:
-    "Full-Stack Developer in Sofia, Bulgaria — React, Next.js, Node.js, PHP, and AI/LLM integrations.",
+    "Full-Stack Engineer in Sofia, Bulgaria — TypeScript, React, Next.js, Node.js, React Native, and AI-assisted development.",
   openGraph: {
-    title: "Aleksandar Kostov — Full-Stack Developer",
+    title: "Aleksandar Kostov — Full-Stack Engineer",
     description:
-      "Full-Stack Developer in Sofia, Bulgaria — React, Next.js, Node.js, PHP, and AI/LLM integrations.",
+      "Full-Stack Engineer in Sofia, Bulgaria — TypeScript, React, Next.js, Node.js, React Native, and AI-assisted development.",
     type: "website",
   },
 };

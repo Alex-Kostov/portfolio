@@ -4,7 +4,7 @@ export const profile: Profile = {
   name: "Aleksandar Kostov",
   shortName: "Alex Kostov",
   title:
-    "Full-Stack TypeScript (React, Next.js, Node, React Native)",
+    "Full-Stack Engineer | TypeScript, React, Next.js, Node.js, React Native | AI-Assisted Development & LLM Integration for Fintech",
   pitch:
     "I build products end to end — typed, maintainable, and production-ready — using Claude and AI-assisted workflows to ship faster without cutting corners.",
   location: "Sofia, Bulgaria",
@@ -17,7 +17,7 @@ export const profile: Profile = {
     { label: "GitHub", href: "https://github.com/Alex-Kostov" },
   ],
   bio: [
-    "I'm a full-stack developer based in Sofia, Bulgaria, with over six years of experience building products end to end — from WordPress and PHP early on to TypeScript-heavy React/Next.js frontends and Node.js services today. I've worked across fintech, crypto, and iGaming, shipping data-dense dashboards, enterprise tables, and API gateways used by quantitative and engineering teams.",
-    "These days I'm especially energized by AI-assisted engineering. I'm a committed Claude enthusiast, and I build LLM-powered applications and automation that ship into real products — not just demos. I care about typed, maintainable code and software that holds up in production.",
+    "I'm a full-stack engineer based in Sofia, Bulgaria, with over six years of experience building products end to end, from TypeScript-heavy React/Next.js frontends to Node.js services and PostgreSQL-backed systems. I've worked across fintech, crypto, and iGaming, shipping real-time trading dashboards, enterprise data tables, and API gateways used by quantitative and engineering teams.",
+    "These days I'm especially energized by AI-assisted engineering. I use Claude, Codex, and other LLMs throughout my workflow, from coding and debugging to refactoring, and I'm focused on LLM integration for fintech. I care about typed, maintainable code and software that holds up in production.",
   ],
 };

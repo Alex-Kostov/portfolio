@@ -2,6 +2,18 @@ import type { SkillGroup } from "./types";
 
 export const skills: SkillGroup[] = [
   {
+    label: "AI",
+    items: [
+      "LLM integrations",
+      "Claude",
+      "Codex",
+      "Anthropic & OpenAI APIs",
+      "Prompt engineering",
+      "AI-assisted coding",
+      "AI-powered automation",
+    ],
+  },
+  {
     label: "Frontend",
     items: [
       "React",
@@ -21,7 +33,7 @@ export const skills: SkillGroup[] = [
   },
   {
     label: "Backend",
-    items: ["Node.js", "Express", "PHP", "REST APIs"],
+    items: ["Node.js", "Express", "REST APIs"],
   },
   {
     label: "Data",
@@ -29,25 +41,10 @@ export const skills: SkillGroup[] = [
   },
   {
     label: "DevOps & Cloud",
-    items: ["AWS", "Docker", "Vercel"],
+    items: ["Docker", "Kubernetes", "AWS", "Vercel"],
   },
   {
     label: "Testing",
     items: ["Vitest", "Playwright"],
-  },
-  {
-    label: "CMS",
-    items: ["WordPress"],
-  },
-  {
-    label: "AI",
-    items: [
-      "LLM integrations",
-      "Claude",
-      "Codex",
-      "Anthropic & OpenAI APIs",
-      "Prompt engineering",
-      "AI-powered automation",
-    ],
   },
 ];
