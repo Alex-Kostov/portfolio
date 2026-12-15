@@ -32,6 +32,10 @@ export const skills: SkillGroup[] = [
     ],
   },
   {
+    label: "Games",
+    items: ["PixiJS", "2D games"],
+  },
+  {
     label: "Backend",
     items: ["Node.js", "Express", "REST APIs"],
   },

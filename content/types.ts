@@ -44,4 +44,6 @@ export interface Project {
   description: string;
   tech: string[];
   links: { label: string; href: string }[];
+  /** Optional screenshot shown at the top of the card; clicking it opens the first link. */
+  image?: { src: string; alt: string; width: number; height: number };
 }
