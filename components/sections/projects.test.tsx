@@ -9,10 +9,32 @@ function getCard(name: RegExp) {
 }
 
 describe("Projects", () => {
-  it("renders Apogee first", () => {
+  it("renders Wick first, then Apogee", () => {
     render(<Projects />);
     const names = screen.getAllByRole("heading", { level: 3 }).map((h) => h.textContent);
-    expect(names).toEqual(["Apogee", "WealthLens"]);
+    expect(names).toEqual(["Wick", "Apogee", "WealthLens"]);
+  });
+
+  it("renders the Wick project with demo and GitHub links", () => {
+    render(<Projects />);
+    const card = getCard(/wick/i);
+    expect(card.getByRole("link", { name: /live demo/i })).toHaveAttribute(
+      "href",
+      "https://wick-trading-app-demo-wt1g.vercel.app/",
+    );
+    expect(card.getByRole("link", { name: /github/i })).toHaveAttribute(
+      "href",
+      "https://github.com/Alex-Kostov/wick-trading-app",
+    );
+  });
+
+  it("links the Wick screenshot to the demo", () => {
+    render(<Projects />);
+    const image = getCard(/wick/i).getByRole("img", { name: /wick on three phones/i });
+    expect(image.closest("a")).toHaveAttribute(
+      "href",
+      "https://wick-trading-app-demo-wt1g.vercel.app/",
+    );
   });
 
   it("renders the Apogee project with demo and GitHub links", () => {
